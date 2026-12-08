@@ -1,5 +1,8 @@
 # vipdf
 
+[![rust badge](https://img.shields.io/static/v1?label=Made%20with&message=Rust&logo=rust&labelColor=e82833&color=b11522)](https://www.rust-lang.org)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+
 A minimal, PDF viewer written in Rust with vim keybindings. PDF pages are rendered on the CPU and displayed in a native
 window.
 
